@@ -1,10 +1,17 @@
 # video-edl-nle-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/actions/workflows/ci.yml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
 
 **Zero-dependency local MCP Server & CLI that turns GPT-6.3 Astra, Codex, and Claude Code JSON rough cuts into DaVinci Resolve, Adobe Premiere Pro, and Final Cut Pro timelines.**
+
+<p align="center">
+  <img src="assets/demo-preview.svg" width="840" alt="video-edl-nle-mcp JSON EDL to FCPXML v1.10, CMX 3600 EDL, and YouTube Chapters" />
+</p>
+
+> Prefer a zero-install browser preview? Try our 100% local [AI JSON EDL to DaVinci / FCPXML Web Converter](https://shortscutai.com/calculators/edl-to-resolve-fcpxml-converter).
 
 OpenAI's **GPT-6.3 Astra** excels at native audio+video rough-cut analysis, but it is **not a drag-and-drop NLE timeline**. `video-edl-nle-mcp` bridges that exact gap locally with zero third-party npm packages:
 
