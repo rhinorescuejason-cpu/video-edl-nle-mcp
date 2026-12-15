@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.2",
+  "name": "video-edl-nle-mcp",
+  "display_name": "AI Video EDL to DaVinci / Premiere / FCPXML MCP",
+  "version": "0.1.0",
+  "description": "Zero-dependency local MCP server converting GPT-6.3 Astra & AI video JSON EDLs into CMX 3600 .edl, FCPXML v1.10, and YouTube chapters.",
+  "author": {
+    "name": "ShortsCutAI",
+    "url": "https://shortscutai.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/video-edl-nle-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/video-edl-nle-mcp.mjs", "--mcp"]
+    }
+  },
+  "tools": [
+    { "name": "edl_validate", "description": "Validate JSON EDL timestamps, SMPTE timecodes & overlap warnings" },
+    { "name": "edl_to_cmx3600", "description": "Export standard CMX 3600 .edl for DaVinci Resolve, Premiere Pro & Avid" },
+    { "name": "edl_to_fcpxml", "description": "Export FCPXML v1.10 timeline with hook markers for Final Cut Pro & Resolve" },
+    { "name": "edl_to_youtube_chapters", "description": "Generate YouTube description chapters & Markdown shot sheets" },
+    { "name": "srt_to_edl_draft", "description": "Turn SRT/VTT captions into a starter JSON EDL for GPT-6.3 Astra" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rhinorescuejason-cpu/video-edl-nle-mcp",
+  "title": "AI Video EDL to DaVinci / Premiere / FCPXML MCP",
+  "description": "Zero-dependency local MCP converting GPT-6.3 Astra & AI JSON EDLs into CMX 3600 .edl, FCPXML v1.10 & YouTube chapters.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://shortscutai.com/open-source",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/releases/download/v0.1.0/video-edl-nle-mcp-0.1.0.mcpb",
+      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

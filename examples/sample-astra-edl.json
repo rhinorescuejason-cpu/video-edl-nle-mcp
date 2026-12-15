@@ -1,0 +1,16 @@
+[
+  {
+    "clip_id": "hook_01_272k_cliff",
+    "master_start": "00:01:12.000",
+    "master_end": "00:01:48.500",
+    "hook_line": "Why unchunked 40-minute videos double your GPT-6.3 Astra bill",
+    "recommended_action": "Tighten 0.9s breath pause at +14s and add 9:16 safe-zone captions"
+  },
+  {
+    "clip_id": "demo_02_proxy_cut",
+    "master_start": "00:06:20.000",
+    "master_end": "00:07:05.000",
+    "hook_line": "Chunking 720p proxies while cutting straight from the 4K master",
+    "recommended_action": "Drop terminal B-roll overlay on spoken line about -n no-clobber"
+  }
+]
