@@ -52,6 +52,12 @@ node ./bin/video-edl-nle-mcp.mjs to-chapters ./examples/sample-astra-edl.json
 - **[`ai-video-agent-skills`](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills)** — 24 free MIT Agent Skills for Shorts, podcasts & GPT-6.3 Astra workflows
 - **Web Hub & Free Browser Tools:** https://shortscutai.com/open-source
 
+## Glama MCP Server Listing
+
+[![video-edl-nle-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp)
+
+Official Glama listing & inspection details: https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp
+
 ## License
 
 [MIT](LICENSE)
