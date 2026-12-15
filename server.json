@@ -13,7 +13,7 @@
     {
       "registryType": "mcpb",
       "identifier": "https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/releases/download/v0.1.0/video-edl-nle-mcp-0.1.0.mcpb",
-      "fileSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "fileSha256": "99f9b1fe5ef65e01deb7aa5b2be73fefdbc355cec9ddc77d4097a890ea18b100",
       "transport": {
         "type": "stdio"
       }
