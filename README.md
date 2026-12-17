@@ -1,6 +1,7 @@
 # video-edl-nle-mcp
 
 [![CI](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/actions/workflows/ci.yml)
+[![GitHub stars](https://img.shields.io/github/stars/rhinorescuejason-cpu/video-edl-nle-mcp?style=social)](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp/stargazers)
 [![Glama MCP Server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
@@ -64,6 +65,10 @@ node ./bin/video-edl-nle-mcp.mjs to-chapters ./examples/sample-astra-edl.json
 [![video-edl-nle-mcp MCP server](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp)
 
 Official Glama listing & inspection details: https://glama.ai/mcp/servers/rhinorescuejason-cpu/video-edl-nle-mcp
+
+## Support
+
+If `video-edl-nle-mcp` saved you timeline work, please consider giving it a ⭐ on [GitHub](https://github.com/rhinorescuejason-cpu/video-edl-nle-mcp) — it helps others discover the project!
 
 ## License
 
