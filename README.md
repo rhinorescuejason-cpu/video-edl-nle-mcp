@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](package.json)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rhinorescuejason-cpu-video-edl-nle-mcp-f1d0b6b1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rhinorescuejason-cpu-video-edl-nle-mcp-f1d0b6b1)
+
 **Zero-dependency local MCP Server & CLI that turns GPT-6.3 Astra, Codex, and Claude Code JSON rough cuts into DaVinci Resolve, Adobe Premiere Pro, and Final Cut Pro timelines.**
 
 <p align="center">
